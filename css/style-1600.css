@@ -1,0 +1,92 @@
+.header {
+    width: 20rem;
+}
+.main {
+    margin-left: 20rem;
+}
+
+.main_header_name {
+    font-size: 7.5rem;
+}
+
+.main_visual {
+    width: 90%;
+}
+
+.section_title {
+    font-size: 6rem;
+}
+
+/* ----------------------
+    About
+----------------------- */
+.section_about {
+    gap: 5rem;
+    width: 85%;
+    img {
+        width: 32.5rem;
+    }
+}
+
+/* ----------------------
+    Skills
+----------------------- */
+
+.skills_container {
+    width: 85%;
+}
+
+.skills_contents {
+    gap: 20rem;
+}
+
+/* ----------------------
+    Works
+----------------------- */
+.works_item {
+    width: 85%;
+}
+.works_item_number {
+    width: 12.5rem;
+}
+.works_content_name {
+    font-size: 3rem;
+}
+.works_content_date {
+    font-size: 1.3rem;
+    span {
+        font-size: 1.6rem;
+    }
+}
+.works_content_tools {
+    p {
+        font-size: 1.6rem;
+    }
+}
+.works_content_outline {
+    font-size: 1.5rem;
+}
+
+/* -------------------------
+    Awards&Certifications
+---------------------------- */
+
+.awards_title {
+    font-size: 4rem;
+    span {
+        font-size: 3.5rem;
+    }
+}
+
+.award_name {
+    font-size: 2rem;
+}
+.contest_name {
+    font-size: 1.75rem;
+}
+
+.certification_list {
+    li {
+        font-size: 1.75rem;
+    }
+}
